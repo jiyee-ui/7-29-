@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="창원, 담양, 제주 고목의 생태와 마을의 기억을 소개하는 웹전시" />
+    <title>나무가 품은 마을 | 한국의 고목</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+    <header class="site-header">
+      <button class="brand" type="button" data-view="home" aria-label="전시 첫 화면으로">
+        <span class="brand-mark">年</span>
+        <span>나무가 품은 마을</span>
+      </button>
+      <nav aria-label="주요 메뉴">
+        <button type="button" data-view="home">전시 소개</button>
+        <button type="button" data-view="list">나무 목록</button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="view active hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">DIGITAL EXHIBITION · 2026</p>
+          <h1 id="hero-title">나무가 품은 마을,<br /><em>한국의 고목</em></h1>
+          <p class="hero-lead">오랜 시간을 견딘 하나의 생명이자, 사람들의 쉼터이며,<br />마을의 기억을 지켜 온 세 고목을 만납니다.</p>
+          <button class="primary-button" type="button" data-view="list">
+            나무의 이야기 만나기 <span aria-hidden="true">→</span>
+          </button>
+          <p class="hero-note">창원 북부리 팽나무 · 담양 대치리 느티나무 · 제주 산천단 곰솔 군</p>
+        </div>
+        <div class="hero-art" aria-label="가지가 넓게 뻗은 고목을 표현한 그림" role="img">
+          <div class="sun"></div>
+          <div class="tree tree-hero"><i></i><b></b><span></span></div>
+          <p class="art-caption">한 그루의 나무는<br />어떻게 마을의 시간이 되었을까요?</p>
+        </div>
+      </section>
+
+      <section id="list" class="view collection" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <p class="eyebrow">EXHIBITION 01–03</p>
+          <h1 id="collection-title">세 그루의 나무,<br /><em>세 마을의 기억</em></h1>
+          <p>나무는 각기 다른 모습으로 살아가지만, 모두 생명의 터전이자 사람들의 삶이 머문 장소였습니다.</p>
+        </div>
+        <div class="tree-cards">
+          <article class="tree-card hackberry">
+            <div class="card-number">01</div>
+            <div class="card-illustration"><div class="tree tree-card-tree"><i></i><b></b><span></span></div></div>
+            <div class="card-content">
+              <p class="tag">공동체 · 신앙</p>
+              <h2>창원 북부리<br />팽나무</h2>
+              <p>마을의 안녕을 빌던 동부마을의 신목</p>
+              <button class="text-button" type="button" data-detail="changwon">이야기 살펴보기 <span>↗</span></button>
+            </div>
+          </article>
+          <article class="tree-card zelkova">
+            <div class="card-number">02</div>
+            <div class="card-illustration"><div class="tree tree-card-tree"><i></i><b></b><span></span></div></div>
+            <div class="card-content">
+              <p class="tag">쉼터 · 전설</p>
+              <h2>담양 대치리<br />느티나무</h2>
+              <p>넓은 그늘과 마을의 기억을 품은 정자나무</p>
+              <button class="text-button" type="button" data-detail="damyang">이야기 살펴보기 <span>↗</span></button>
+            </div>
+          </article>
+          <article class="tree-card pine">
+            <div class="card-number">03</div>
+            <div class="card-illustration"><div class="tree tree-card-tree"><i></i><b></b><span></span></div></div>
+            <div class="card-content">
+              <p class="tag">의례 · 숲</p>
+              <h2>제주 산천단<br />곰솔 군</h2>
+              <p>제사의 터를 감싸는 여러 그루의 고목</p>
+              <button class="text-button" type="button" data-detail="jeju">이야기 살펴보기 <span>↗</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="detail" class="view detail" aria-live="polite">
+        <button class="back-button" type="button" data-view="list">← 세 나무 목록</button>
+        <div id="detail-content"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>나무가 품은 마을, 한국의 고목</p>
+      <p>자료 출처는 각 상세 화면에서 확인할 수 있습니다.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
